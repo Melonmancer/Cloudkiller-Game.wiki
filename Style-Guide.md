@@ -1,12 +1,15 @@
 # Colour Palette 
 
 Character - bright warm colours.
+
 ![IMG_6451 (2)](https://github.com/user-attachments/assets/fea59d8a-1c4e-4b72-9be2-ba2fd3788abb)
 
 Environment - desaturated midtones.
+
 ![IMG_6451 (1)](https://github.com/user-attachments/assets/874aead7-eff0-4d1a-8219-dcd61f19b89e)
 
 Angels - dark, grotty, and desaturated with yellow accents.
+
 ![IMG_6451](https://github.com/user-attachments/assets/f978a5f8-efbf-4fc2-86b6-73fe5634614a)
 
 
