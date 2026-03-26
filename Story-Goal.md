@@ -1,0 +1,2 @@
+The player has entered heaven as a scout for the rest of the demons who want to stage an attack on heaven and take it over.
+The goal of the player is to sneak their way to the highest level of heaven and place a portal there that the rest of the demons can get through.
