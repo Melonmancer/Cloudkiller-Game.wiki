@@ -36,3 +36,9 @@ direction = new Vector3(horizontal, 0f, vertical).normalized;_
 
 _//Moves the player object in the new direction  
 playerObject.transform.Translate(direction * speed * Time.deltaTime);_  
+  
+  
+  
+  
+# Updating this Page  
+If there's anything you need clarification on, or that you think should be added to this page, please get in touch with me! ~Charles
