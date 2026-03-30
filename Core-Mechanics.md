@@ -1,17 +1,34 @@
-* Player movement: 3D - walking, sprinting, crouching.
+# **Player Movement**
+* Walking Sneaking Attacking Sprinting
+* 3D 3rd person camera view
 
-* Stealth: hiding from the line of sight of small and big angels.
+# **Stealth**
+* Use the environment to hide
+* Stay out of line of sight of small and big angels
 
-* Disguise: pick up hides that small angels drop when killed to create disguise. Player is either disguised or not disguised. Disguise falls apart the more contact the player has with small angels. When disguised, the player can be exposed to the big angel for longer than if not disguised before the big angel kills them. Eg: When not disguised the player has 3 seconds to hide before they get killed, if they are in a 5 metre radius of the big angel. When disguised the player has 5 seconds.
+# **Disguise**
+* Retrieve hide from dead small angels to create a disguise
+* Player is either disguised or not diguised
+* Life of the disguise is timer based. Falls apart quicker the more player interacts with small angels
+* Player can be around the big angel for longer when disguised. If player isn't disguised the big angel will automatically kill them.
+> Eg: When not disguised the player has 3 seconds to hide before they get killed, if they are in a 5 metre radius of the big angel. When disguised the player has 5 seconds.
 
-* Attack: swing knife at smaller angels.
+# **Attack**
+Use weapon to kill smaller angels
+Angels cannot be killed any other way
 
-* Interaction with medium angels: player can talk to and understand the clues that the medium angels give out when they are disguised. If the player is not disguised, they cannot understand the angels and it looks like they are just spouting gibberish.
+# **Angel Interaction**
+* Small Angels: Can only be killed, player cannot interact with them in any other way
+* Medium Angels: Player can interact with them and get guidance as to which way to go. If they are disguised the angels will respond if not they will ignore you
+* Big Angel: Always watching and following the player. Moves much slower allowing the player to leave the area. If the player stand still for too long the big angel will kill them. The big angel cannot be killed.
 
-* Big Angel is always tracking and following the player's position, but it moves slower than the player so that player can run away from it and avoid it. Because of this, if the player stands still for too long, the big angel will catch up to them.
+# **Death**
+* If the player gets too close to the big angel for too long, they die. 
+* If they player gets overwhelmed by small angels the big angel is called over. 
+* If the player tries to talk to too many medium angels without being disguised, the big angel will be called over as well. 
+* If the player stands still for too long, the big angel will catch up to them, and they will be killed.
 
-* Death: If the player gets too close to the big angel for too long, they die. If they player gets overwhelmed by small angels the big angel is called over. If the player tries to talk to too many medium angels without being disguised, the big angel will be called over as well. If the player stands still for too long, the big angel will catch up to them, and they will be killed.
-
+# **Misc**
 * Menus: Main, Pause (play, controls, quit)
 * Background music
 * SFX
