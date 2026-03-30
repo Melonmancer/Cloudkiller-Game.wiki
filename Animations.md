@@ -9,9 +9,17 @@ Software: Maya
 * Injury
 * Death
 
-# **Angels**
+# **Small Angels**
 * Idle
 * Walk/Float
 * Attack
 * Injury
 * Death
+
+# **Medium Angels**
+* Idle
+* Interact
+
+# **Big Angel**
+* Movement 
+* Killing/Catching
