@@ -10,6 +10,14 @@
 ![IMG_6521](https://github.com/user-attachments/assets/1e089917-c70e-441d-82a5-96af2167eeb2)
 
 
-# Angel Characters
+# Angel Character Concepts
 ![IMG_6512 (1)](https://github.com/user-attachments/assets/9e61f18a-4229-4edf-95d6-8dfd908d8de8)
 ![IMG_6457](https://github.com/user-attachments/assets/a840f745-9bac-4680-ac37-c2d297bae0e8)
+![MediumAngelConcepts](https://github.com/user-attachments/assets/fce75601-ffb3-4b54-adb7-10e6bfece686)
+
+
+# Small Angel Turnarounds
+![SmallAngelsTurnaround](https://github.com/user-attachments/assets/07a774d2-61c8-4f0f-a67f-fffad5b77d5e)
+
+
+
