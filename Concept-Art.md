@@ -11,8 +11,11 @@
 
 
 # Angel Character Concepts
-![IMG_6512 (1)](https://github.com/user-attachments/assets/9e61f18a-4229-4edf-95d6-8dfd908d8de8)
+Initial sketches
 ![IMG_6457](https://github.com/user-attachments/assets/a840f745-9bac-4680-ac37-c2d297bae0e8)
+Small Angel
+![IMG_6512 (1)](https://github.com/user-attachments/assets/9e61f18a-4229-4edf-95d6-8dfd908d8de8)
+Medium Angel
 ![MediumAngelConcepts](https://github.com/user-attachments/assets/fce75601-ffb3-4b54-adb7-10e6bfece686)
 
 
