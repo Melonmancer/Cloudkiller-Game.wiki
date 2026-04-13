@@ -13,3 +13,5 @@ Welcome to the Cloudkiller-Game wiki!
 [Story Goal](https://github.com/Melonmancer/Cloudkiller-Game/wiki/Story-Goal)
 
 [Style Guide](https://github.com/Melonmancer/Cloudkiller-Game/wiki/Style-Guide)
+
+[Vertical Slice/ MVP](https://github.com/Melonmancer/Cloudkiller-Game/wiki/Vertical-Slice-MVP)
