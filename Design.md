@@ -1,4 +1,12 @@
 # Level Design
-* Level 1
-* Linear path
-* Start from portal - End on mountain
+## Level 1
+* Player begins at portal without a disguise
+* To complete the first level they must make their way to the mountain 
+* Along the way they will encounter a single small which they must kill
+* They will use the "flesh" dropped from the angels to equip a disguise 
+* This can be toggled on and off
+* The player will then continue through the level and encounter more angels, allowing them to test out the design
+* As they make their way through the level the player will be able to see the mountain which is where they need to go
+* Throughout the level there will be obstacles for the player to hide behind so that they are not spotted by the angels
+* The Seraphim will be constantly looking for the player 
+
