@@ -1,4 +1,8 @@
-Software: Maya
+Animations will be created in softwares like Maya or Blender
+
+There are a total of 4 characters that need to be animated : The player, small angel, medium angel and big angel
+
+Each character will have a set of animations that will be created and implemented into Unity
 
 # **Player**
 * Idle
@@ -9,9 +13,9 @@ Software: Maya
 * Injury
 * Death
 
-# **Small Angels**
+# **Cherubs (Small Angels)**
 * Idle
-* Walk/Float
+* Float
 * Attack
 * Injury
 * Death
@@ -20,6 +24,6 @@ Software: Maya
 * Idle
 * Interact
 
-# **Big Angel**
-* Movement 
+# **Seraphim (Big Angel)**
+* Float 
 * Killing/Catching
