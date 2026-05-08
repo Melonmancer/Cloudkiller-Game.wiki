@@ -1,4 +1,7 @@
-# Level Design
+As the player progresses through the different levels the environment will change
+
+The 1st level is considered to be the primitive level with the overall design being natural. Eg. Rocks, trees, abandoned structures.
+
 ## Level 1
 * Player begins at portal without a disguise
 * To complete the first level they must make their way to the mountain 
