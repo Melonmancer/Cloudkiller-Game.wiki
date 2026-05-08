@@ -1,5 +1,9 @@
 Welcome to the Cloudkiller-Game wiki!
 
+This wiki will contain information about the games creation, including concepts, models, audio ect.
+
+As the game is only in the first semester of development some details mentioned in this wiki have not been implemented into the game. 
+
 [Animation](https://github.com/Melonmancer/Cloudkiller-Game/wiki/Animations)
 
 [Audio](https://github.com/Melonmancer/Cloudkiller-Game/wiki/Audio)
