@@ -1,25 +1,33 @@
-* Software used: Reaper, Garage Band
-* Format: .ogg, .wav, .mP3
+To create and edit the audio, software such as Reaper and GarageBand will be used
+The files will be exported as either .ogg, .wav, or .mP3 and then implemented into Unity
 
-# **Background/Misc**
+
+## Background / Miscellaneous 
 * Looped music track: angelic, ethereal
-* Changes when 'Big Angel' is nearby
+* Changes when the 'Seraphim' is nearby
 * Menu Selection
 * Selection/interaction
+* Health Upgrade
+* Respawn
 
-# **Player**
-* Walk
-* Sprint
-* Attack
+## Player
+* Walk/Sprinting - footsteps (changes depending on surface)
+* Attack 
 * Injury
 * Death
 
-# **Angel**
+## Cherub
+* Movement - sound of wings 
+* Attack
+* Alert
+* Death
+
+## Medium Angel
 * Movement
-* Attack
-* Injury
-* Death
-* Dialogue
+* Dialogue/interaction
+
+## Seraphim
+* Screeches/Vocal noise
 
 # Dialogue SFX Examples
 * [Undertale Voice SFX](https://www.youtube.com/watch?v=-HEhl8kq1rA)
