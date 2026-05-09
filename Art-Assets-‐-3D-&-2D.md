@@ -10,6 +10,7 @@
 * Health Upgrade
 
 ## Environment Models
+* Archways
 * Portal
 * Rocks
 * Trees
