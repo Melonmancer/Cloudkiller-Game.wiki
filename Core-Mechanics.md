@@ -16,22 +16,22 @@
 * If the player stays within the eyesight of the Cherubs they strength of the disguise will diminish
 
 ## Attack
-Use weapon to kill smaller angels
-Angels cannot be killed any other way
+* When players click on the angels they will activate the attack sequence, killing the angels
+* Angels cannot be killed any other way
 
 ## Angel Interaction
-* Cherubs: Can only be killed, player cannot interact with them in any other way.
+* Cherubs: Can only be killed, will attack player if player is spotted.
 * Cherub 'Snitch: Will spot the player and call the Seraphim over
 * Medium Angels: Player can interact with them and get guidance as to which way to go. If they are disguised the angels will respond if not they will ignore you
 * Seraphim: Always watching and following the player. Moves much slower allowing the player to leave the area. If the player stand still for too long the big angel will kill them. The big angel cannot be killed.
 
-# **Death**
+## Death
 * If the player gets too close to the Seraphim for too long, they die. 
 * If they player gets overwhelmed by small angels the Seraphim is called over. 
 * If the player tries to talk to too many medium angels without being disguised, the Seraphim will be called over as well. 
 * If the player stands still for too long, the Seraphim will catch up to them, and they will be killed.
 
-# **Misc**
+## Misc
 * Menus: Main, Pause (play, controls, quit)
 * Background music
 * SFX
