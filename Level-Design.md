@@ -1,5 +1,10 @@
 As the player progresses through the different levels the environment will change
 
+<img width="500" height="300" alt="Environment:Level_Layout" src="https://github.com/user-attachments/assets/a74e301d-c8ed-427b-8991-3c4195c5db4e" />
+
+> Above is an early mockup of the environment layout/ levels. Has been altered since. Will be potentially used for continuing levels.
+
+
 The 1st level is considered to be the primitive level with the overall design being natural. Eg. Rocks, trees, abandoned structures.
 
 ## Level 1
