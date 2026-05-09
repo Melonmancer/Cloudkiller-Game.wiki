@@ -13,7 +13,8 @@
 * This disguise can be toggled on or off using the 'E/e' key
 * If a player remains undisguised they time between them being spotted and attacked is shortened
 * If the player is disguised that time will increase
-* If the player stays within the eyesight of the Cherubs they strength of the disguise will diminish
+* If the player stays within the eyesight of the Cherubs the strength of the disguise will diminish
+* If the player stays within the eyesight of the Seraphim the strength of the disguise will diminish faster
 
 ## Attack
 * When players click on the angels they will activate the attack sequence, killing the angels
