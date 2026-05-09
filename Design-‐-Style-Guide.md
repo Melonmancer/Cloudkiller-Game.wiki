@@ -40,3 +40,10 @@ The moodboard on the Figma has insipiration for the charcaters, environment and 
 * Floating islands that represent each level.
 * Overall design of each level will be slightly different from the last.
 * Obstacles for the player to hide behind and avoid the angels.
+
+# UI
+* Pink and White Colouring
+* Menus: Main, Pause, Options
+* Health Bar
+* Disguise Health
+* Angel Alterness
