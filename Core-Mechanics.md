@@ -1,32 +1,35 @@
-# **Player Movement**
-* Walking Sneaking Attacking Sprinting
-* 3D 3rd person camera view
+## Player Movement
+* The player can freely move around the 3D level which includes jumping onto platforms and hiding behind obstacles in order to progress
+* 3rd person camera movement with typical PC controls
 
-# **Stealth**
-* Use the environment to hide
-* Stay out of line of sight of small and big angels
+## Stealth
+* Players must avoid the angels by sneaking though the level
+* Even though the Cherubs can be killed, if spotted the player will be chased and attacked causing them to lose health
+* By using the obstacles in the level the player can move undetected and if they are spotted players can hide behind the obstacles
 
-# **Disguise**
-* Retrieve hide from dead small angels to create a disguise
-* Player is either disguised or not diguised
-* Life of the disguise is timer based. Falls apart quicker the more player interacts with small angels
-* Player can be around the big angel for longer when disguised. If player isn't disguised the big angel will automatically kill them.
-> Eg: When not disguised the player has 3 seconds to hide before they get killed, if they are in a 5 metre radius of the big angel. When disguised the player has 5 seconds.
+## Disguise
+* If the player kills a Cherub they will be able to equip a disguise. You are essentially collecting pieces of them to build this disguise
+* The strength of the disguise depends on the number of Cherubs killed
+* This disguise can be toggled on or off using the 'E/e' key
+* If a player remains undisguised they time between them being spotted and attacked is shortened
+* If the player is disguised that time will increase
+* If the player stays within the eyesight of the Cherubs they strength of the disguise will diminish
 
-# **Attack**
+## Attack
 Use weapon to kill smaller angels
 Angels cannot be killed any other way
 
-# **Angel Interaction**
-* Small Angels: Can only be killed, player cannot interact with them in any other way
+## Angel Interaction
+* Cherubs: Can only be killed, player cannot interact with them in any other way.
+* Cherub 'Snitch: Will spot the player and call the Seraphim over
 * Medium Angels: Player can interact with them and get guidance as to which way to go. If they are disguised the angels will respond if not they will ignore you
-* Big Angel: Always watching and following the player. Moves much slower allowing the player to leave the area. If the player stand still for too long the big angel will kill them. The big angel cannot be killed.
+* Seraphim: Always watching and following the player. Moves much slower allowing the player to leave the area. If the player stand still for too long the big angel will kill them. The big angel cannot be killed.
 
 # **Death**
-* If the player gets too close to the big angel for too long, they die. 
-* If they player gets overwhelmed by small angels the big angel is called over. 
-* If the player tries to talk to too many medium angels without being disguised, the big angel will be called over as well. 
-* If the player stands still for too long, the big angel will catch up to them, and they will be killed.
+* If the player gets too close to the Seraphim for too long, they die. 
+* If they player gets overwhelmed by small angels the Seraphim is called over. 
+* If the player tries to talk to too many medium angels without being disguised, the Seraphim will be called over as well. 
+* If the player stands still for too long, the Seraphim will catch up to them, and they will be killed.
 
 # **Misc**
 * Menus: Main, Pause (play, controls, quit)
