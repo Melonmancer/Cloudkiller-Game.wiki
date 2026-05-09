@@ -1,7 +1,5 @@
 As the player progresses through the different levels the environment will change
 
-The 1st level is considered to be the primitive level with the overall design being natural. Eg. Rocks, trees, abandoned structures.
-
 ## Level 1
 * Player begins at portal without a disguise
 * To complete the first level they must make their way to the mountain 
@@ -12,4 +10,7 @@ The 1st level is considered to be the primitive level with the overall design be
 * As they make their way through the level the player will be able to see the mountain which is where they need to go
 * Throughout the level there will be obstacles for the player to hide behind so that they are not spotted by the angels
 * The Seraphim will be constantly looking for the player 
+
+
+The 1st level is considered to be the primitive level with the overall design being natural. Eg. Rocks, trees, abandoned structures.
 
