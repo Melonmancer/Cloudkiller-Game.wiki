@@ -17,6 +17,8 @@ Examples:
 * SmallAngel.cs
 * CalculateVision.cs
 
+All other objects in the Unity project, such as prefabs and imported assets, should be named using PascalCase as above, and named after the asset they represent.
+
 # Syntax Conventions  
 Variables should always be declared at the top of a script (before any functions), or at the top of the function in which it is used.  
 Whenever curly brackets are used, the contents inside should be indented and placed on new lines.  
@@ -37,8 +39,5 @@ direction = new Vector3(horizontal, 0f, vertical).normalized;_
 _//Moves the player object in the new direction  
 playerObject.transform.Translate(direction * speed * Time.deltaTime);_  
   
-  
-  
-  
-# Updating this Page  
-If there's anything you need clarification on, or that you think should be added to this page, please get in touch with me! ~Charles
+# File Structure Conventions
+All files used in the Unity project should be stored and organised based on the type of asset and their role in the game. Currently, the project's asset folder includes folders for scripts, prefabs, imported meshes, scenes, and so on. These folders break down further into topics, such as the script folder containing folders for 'Angel' scripts, and 'Player' scripts. This mode of organisation will make it easier to find key files and navigate the project without accidentally disturbing the work of other contributors.
