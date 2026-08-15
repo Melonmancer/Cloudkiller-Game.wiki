@@ -1,18 +1,16 @@
 # Colour Palette 
 
-Character - Bright warm colours.
+Character - Bright warm colours. Red, yellow and pink.
 
 ![IMG_6454 (1)](https://github.com/user-attachments/assets/942bae01-295c-4a6a-8d49-bdc290f6ecd2)
 
 
-Environment - Desaturated mid-tones.
-
-![IMG_6454](https://github.com/user-attachments/assets/77189f16-80ed-4652-8c50-1196c1c8b19d)
+Environment - Desaturated greens and purples.
 
 
-Angels - Dark, grotty, and desaturated with yellow accents.
 
-![IMG_6454 (2)](https://github.com/user-attachments/assets/81a9e347-41ae-4ee5-aa4d-0bc4b252ebeb)
+Angels - whites, greens and purples. Skin is cold, clammy and deceased looking.
+
 
 
 
@@ -26,7 +24,7 @@ The moodboard on the Figma has insipiration for the charcaters, environment and 
 - Body horror
 
 # Characters
-* Player: Small, stealthy/sneaky devil. Not extremely conspicuous as to not draw attention.
+* Player: Small, stealthy/sneaky devil. Not extremely conspicuous as to not draw attention. The player contrasts heavily to the environment in terms of colour, to show they do not belong in this environment.
 * Small Angel: Small and relatively weak-looking as they will be killed frequently.
 * Medium Angel: A bit bigger than the player in scale. Creepy but more approachable than the small and big angels as they can be communicated with.
 * Big Angel: Large, imposing and unsettling to look at as they cannot be defeated, only avoided.
@@ -42,7 +40,7 @@ The moodboard on the Figma has insipiration for the charcaters, environment and 
 * Obstacles for the player to hide behind and avoid the angels.
 
 # UI
-* Pink and White Colouring
+* Pink, red and yellow colouring
 * Menus: Main, Pause, Options
 * Health Bar
 * Disguise Health
