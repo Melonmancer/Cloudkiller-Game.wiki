@@ -10,7 +10,7 @@
 ![IMG_6521](https://github.com/user-attachments/assets/1e089917-c70e-441d-82a5-96af2167eeb2)
 
 # Player Character Colour Reference
-<img width="2048" height="2048" alt="IMG_7021" src="https://github.com/user-attachments/assets/2aa8650c-8b41-4e11-9742-2be03b487b6d" />
+![IMG_6457](https://github.com/user-attachments/assets/2aa8650c-8b41-4e11-9742-2be03b487b6d)
 
 
 # Angel Character Concepts
@@ -23,8 +23,8 @@ Small Angel
 Medium Angel
 ![MediumAngelConcepts](https://github.com/user-attachments/assets/fce75601-ffb3-4b54-adb7-10e6bfece686)
 Seraphim
-<img width="2798" height="1757" alt="IMG_6722" src="https://github.com/user-attachments/assets/48c3679b-c786-4474-b6b8-86a5474284c5" />
-<img width="1301" height="1640" alt="IMG_7019" src="https://github.com/user-attachments/assets/67346de2-dc8a-4dd0-a6ac-31049b2d6480" />
+![IMG_6457](https://github.com/user-attachments/assets/48c3679b-c786-4474-b6b8-86a5474284c5)
+![IMG_6457](https://github.com/user-attachments/assets/67346de2-dc8a-4dd0-a6ac-31049b2d6480)
 
 
 # Small Angel Turnarounds
