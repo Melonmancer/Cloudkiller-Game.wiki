@@ -1,4 +1,4 @@
- # Player Character Concepts
+# Player Character Concepts
 
  
 ![IMG_6463](https://github.com/user-attachments/assets/6a6e82f3-c657-40be-9afd-c633bf312adf)
@@ -17,6 +17,8 @@
 Initial sketches
 ![IMG_6457](https://github.com/user-attachments/assets/a840f745-9bac-4680-ac37-c2d297bae0e8)
 Extra sketches
+![alt](url)<img width="2360" height="1640" alt="IMG_7018" src="https://github.com/user-attachments/assets/f9f6b7b4-544d-4232-ad5a-6529458aceb9" />
+
 <img width="2360" height="1640" alt="IMG_7018" src="https://github.com/user-attachments/assets/9012fe8c-d159-47f4-8615-b6980ea4bd36" />
 Small Angel
 ![IMG_6512 (1)](https://github.com/user-attachments/assets/9e61f18a-4229-4edf-95d6-8dfd908d8de8)
