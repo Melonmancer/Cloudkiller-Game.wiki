@@ -1,7 +1,8 @@
 # 3D Model & 2D Art
 ## Characters
 * Player
-* Cherub (Small Angel) - two variations
+* Eyeball (Small Angel)
+* Baby Eyeball (static security camera)
 * Medium Angel
 * Seraphim (Big Angel)
 
@@ -24,5 +25,6 @@ All 3D model will have an appropriately designed texture which matches with the 
 # UI
 * Health Bar
 * Disguise Life Indicator
-* Menu
+* Main Menu
+* Pause Menu
 * Angel Alertness Indicator
