@@ -1,3 +1,4 @@
+# Sem 1 Level Design (Old)
 As the player progresses through the different levels the environment will change
 
 <img width="500" height="300" alt="Environment:Level_Layout" src="https://github.com/user-attachments/assets/a74e301d-c8ed-427b-8991-3c4195c5db4e" />
@@ -20,9 +21,28 @@ The 1st level is considered to be the primitive level with the overall design be
 
 A combination of the two images below will make up the layout of the level. This is subject to change.
 
-<img width="1000" height="550" alt="concepts" src="https://github.com/user-attachments/assets/5c938c24-7f09-43ec-a416-8f3a0c0f198d" />
+<img width="650" height="550" alt="concepts" src="https://github.com/user-attachments/assets/5c938c24-7f09-43ec-a416-8f3a0c0f198d" />
 
-<img width="530" height="590" alt="IMG_1284" src="https://github.com/user-attachments/assets/8e260fea-454a-461d-b924-5b40fc18015c" />
+<img width="530" height="530" alt="IMG_1284" src="https://github.com/user-attachments/assets/8e260fea-454a-461d-b924-5b40fc18015c" />
 
+# Sem 2 Level Design (New)
+
+## The Cave
+Inside a winding system of rocky caverns crawling with newborn angels, there is a hidden gateway that will allow you to infiltrate heaven. Although hidden from the angels above players will need to navigate the winding tunnels and avoid the angels.
+
+Goal: Introduces the player to the game and base mechanics which is stealth and combat.
+
+Structure: Small linear and tight hallways. Challenges in the form of small angel patrols - players will be able to see enemies ahead and plan the next move. Un-killable angels on the walls encourage stealth as players cannot continue just by killing (solves the issue we had last semester.
+
+Appearance: Rocky surfaces on floor ceiling and walls. Luminescent moss provides ghostly lights through the level. The starting zone is a small and old stone temple. 
+
+![alt](url)
+
+## The Borderlands
+The city where the angels lie ahead, which is protected by impenetrable. A hidden gateway found in the chaotic borderlands outside of the city. Players will be pursued by the Seraphim and a pack of informants. Trees and structures dotted about the level will provide cover and allow players to sneak past.
+
+Goal: Introduces players to a more advanced stealth system (informants will bring the Seraphim toward the player. Combines the mechanics and angels from the previous levels as a final challenge.
+
+Structure: Series of floating islands with challenges in the form of platforming and patrolling angels. The Seraphim is an omnipresent threat which will navigate to where the players was last spotted. 
 
 
