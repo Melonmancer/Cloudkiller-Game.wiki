@@ -1,8 +1,10 @@
-Welcome to the Cloudkiller-Game wiki!
+## Welcome to Jumping Imp Game's Cloudkiller-Game wiki!
 
 This wiki will contain information about the games creation, including concepts, models, audio ect.
 
-As the game is only in the first semester of development some details mentioned in this wiki have not been implemented into the game. 
+Game is now in the second semester of development.
+
+> Please Note: There may be some content in this wiki which no longer exists within the game.
 
 [Marketing](https://github.com/Melonmancer/Cloudkiller-Game/wiki/Marketing)
 
