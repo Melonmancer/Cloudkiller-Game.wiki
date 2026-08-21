@@ -31,10 +31,12 @@ The moodboard on the Figma has insipiration for the charcaters, environment and 
 
 # Props/Weapons
 * Player's knife: Discrete, not flashy. Simple design that reflects the overall aesthetic of the player and hell itself.
-* Health Upgrade:
+* Health Upgrade (Removed)
 * Portal between Heaven and Hell: A method the devils use to infiltrate Heaven and eventually attack it.
 
 # Environment
+* Cave (tutorial like level)
+* The Borderlands (The area before the angel city)
 * Floating islands that represent each level.
 * Overall design of each level will be slightly different from the last.
 * Obstacles for the player to hide behind and avoid the angels.
@@ -45,3 +47,4 @@ The moodboard on the Figma has insipiration for the charcaters, environment and 
 * Health Bar
 * Disguise Health
 * Angel Alterness
+* Angel Shield Indicator
