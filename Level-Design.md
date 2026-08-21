@@ -36,7 +36,11 @@ Structure: Small linear and tight hallways. Challenges in the form of small ange
 
 Appearance: Rocky surfaces on floor ceiling and walls. Luminescent moss provides ghostly lights through the level. The starting zone is a small and old stone temple. 
 
-![alt](url)
+<img width="800" height="500" alt="Refined_Level_Design_2" src="https://github.com/user-attachments/assets/666e0333-d480-49a2-a8be-6a48e82197b4" />
+
+<img width="800" height="500" alt="Refined_Level_Design_" src="https://github.com/user-attachments/assets/870acd6e-ad98-4935-8f9e-4278ad0d6055" />
+
+
 
 ## The Borderlands
 The city where the angels lie ahead, which is protected by impenetrable. A hidden gateway found in the chaotic borderlands outside of the city. Players will be pursued by the Seraphim and a pack of informants. Trees and structures dotted about the level will provide cover and allow players to sneak past.
