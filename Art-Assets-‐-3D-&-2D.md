@@ -8,7 +8,7 @@
 
 ## Props
 * Player Weapon: Devil's Dagger
-* Disguise pick up
+* Disguise Collectable
 * Health Upgrade (REMOVED)
 
 ## Environment Models
@@ -20,6 +20,8 @@
 * Well
 * Abandoned Building
 * Stalagmites/Stalactites
+* Light Source - glowing moss/cracks
+* Pillars
 
 # Textures
 All 3D model will have an appropriately designed texture which matches with the colour palette and aesthetic mentioned in the [Style Guide](https://github.com/Melonmancer/Cloudkiller-Game/wiki/Design-%E2%80%90-Style-Guide) section of the Wiki.
