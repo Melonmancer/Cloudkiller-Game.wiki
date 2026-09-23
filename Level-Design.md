@@ -49,7 +49,7 @@ Goal: Introduces players to a more advanced stealth system (informants will brin
 
 Structure: Series of floating islands with challenges in the form of platforming and patrolling angels. The Seraphim is an omnipresent threat which will navigate to where the players was last spotted. 
 
-<img width="1765" height="2901" alt="Untitled_Artwork (13)" src="https://github.com/user-attachments/assets/6c898b9c-2085-4521-8181-573ca9e89a75" />
+![IMG_6463](https://github.com/user-attachments/assets/6c898b9c-2085-4521-8181-573ca9e89a75)
 
 
 
