@@ -32,4 +32,4 @@ All 3D model will have an appropriately designed texture which matches with the 
 * Main Menu
 * Pause Menu
 * Angel Alertness Indicator
-* Angel Shield Indicator
+* Angel Shield / Player Bound Indicator
