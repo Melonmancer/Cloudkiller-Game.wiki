@@ -1,29 +1,29 @@
 Animations will be created in softwares like Maya or Blender
 
-There are a total of 4 characters that need to be animated : The player, small angel, medium angel and big angel
+There are a total of 4 characters that need to be animated : The player, Cherub (Eyeball), Snitch (Mouth) & Seraphim
 
 Each character will have a set of animations that will be created and implemented into Unity
 
 # **Player**
 * Idle
-* Walk
-* Sneak/Crouch
-* Sprint
+* Run
 * Attack
-* Injury
+* Jump
 * Death
 
-# **Cherubs (Small Angels)**
+# **Cherubs (Eyeball)**
 * Idle
-* Float
+* Movement
 * Attack
-* Injury
 * Death
 
-# **Medium Angels**
+# **Snitch (Mouth)**
 * Idle
-* Interact
+* Movement
+* Death
 
 # **Seraphim (Big Angel)**
 * Float 
-* Killing/Catching
+
+# Misc
+* Eyeballs and Arms located in the Cave Level
