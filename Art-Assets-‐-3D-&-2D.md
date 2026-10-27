@@ -24,6 +24,7 @@
 * Water Fountain
 * Plinths
 * Flowers with eyes
+* Ruins
 
 # Textures
 All 3D model will have an appropriately designed texture which matches with the colour palette and aesthetic mentioned in the [Style Guide](https://github.com/Melonmancer/Cloudkiller-Game/wiki/Design-%E2%80%90-Style-Guide) section of the Wiki.
