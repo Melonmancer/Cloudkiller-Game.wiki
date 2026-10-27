@@ -51,7 +51,7 @@ Structure: Series of floating islands with challenges in the form of platforming
 
 ![IMG_6463](https://github.com/user-attachments/assets/6c898b9c-2085-4521-8181-573ca9e89a75)
 
-# Prop Placement in the Borderlands:
+### Prop Placement in the Borderlands:
 ![IMG_6463](https://github.com/user-attachments/assets/d25013e3-0413-409a-a51b-a295d4a63ddc)
 
 
