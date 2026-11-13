@@ -1,3 +1,4 @@
+# Semester 1
 ## What went well
 * A huge amount of progress was made as far as the gameplay goes
 * Eg. animations textures, complex mechanics
@@ -20,3 +21,11 @@
 * Naming of the scenes and hierarchy could be more structured and cohesive
 * Organise the material folder
 * Made a camera from the beginning instead of Cinemachine
+
+# Semester 2
+
+## What went well
+
+## What didn't go well
+
+## What we would have done differently
