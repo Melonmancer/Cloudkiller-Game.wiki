@@ -24,6 +24,8 @@
 
 # Semester 2
 
+## Showcase
+
 ## What went well
 
 ## What didn't go well
