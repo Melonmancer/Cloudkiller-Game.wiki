@@ -14,3 +14,9 @@ _Linking to objects_<br>
 Once a patrol path is set, it must be linked up to the entity in question. <br>
 For a moving platform, add your parent 'node patrol path' object into the moving platform prefab's 'Node Path' field in the moving platform script.
 For the Seraphim or its spotlight, you must use a Seraphim checkpoint to set new patrols. See below for information on setting up a Seraphim checkpoint. <br>
+
+## Respawn Points
+
+## Angel Spawners
+
+## The Seraphim
