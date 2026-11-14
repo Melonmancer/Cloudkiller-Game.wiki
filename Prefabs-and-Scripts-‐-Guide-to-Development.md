@@ -16,6 +16,8 @@ For a moving platform, add your parent 'node patrol path' object into the moving
 For the Seraphim or its spotlight, you must use a Seraphim checkpoint to set new patrols. See below for information on setting up a Seraphim checkpoint. <br>
 
 ## Respawn Points
+Respawn points allow the player to save progress in the level and reappear midway through on death. Use the respawn point prefab to set up a new respawn. It has two parts, the collider and the point. The point is the position the player respawns at. The collider activates the respawn point when the player touches it. You can move these two independently of each other.
+KNOWN BUG: The respawn system does not properly account for the absence of certain enemies in a level. If you are making a new scene and running into error messages when the player dies, make sure the scene contains empty objects tagged 'BigAngelSpawner' 'SmallAngelSpawner' and 'SnitchAngelSpawner'. Working on a fix for this.
 
 ## Angel Spawners
 
