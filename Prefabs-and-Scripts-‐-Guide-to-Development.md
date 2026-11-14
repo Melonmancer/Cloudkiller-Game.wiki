@@ -21,9 +21,9 @@ KNOWN BUG: The respawn system does not properly account for the absence of certa
 
 ## Angel Spawners
 Angel spawners create new angels in the scene, and allow angels to be reset when the player is killed. Angel prefabs should never be directly added to a scene, as these angels will encounter errors pathfinding, and won't reset when the player dies. Instead, add angel spawners. The SmallAngelSpawner and SnitchAngelSpawner prefab work out of the box, but all the values inside can be further modified to alter the statistics of the spawned angels. For angels to properly navigate, you must also bake a navigation mesh for the scene. Details on how to do this can be found online.<br>
-Small Angels chase the player around, and kill them by attacking.
-Snitch Angels alert the scene's Seraphim when they detect the player, sending it into pursuit mode.
-Note: The snitch angel is designed to work with the Seraphim, and may throw error messages if added to a level that does not contain a Seraphim.
+Small Angels chase the player around, and kill them by attacking. <br>
+Snitch Angels alert the scene's Seraphim when they detect the player, sending it into pursuit mode. <br>
+Note: The snitch angel is designed to work with the Seraphim, and may throw error messages if added to a level that does not contain a Seraphim. <br>
 
 ## The Seraphim
 The Seraphim 
