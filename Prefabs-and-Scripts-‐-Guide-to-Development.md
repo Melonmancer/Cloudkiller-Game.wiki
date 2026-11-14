@@ -16,9 +16,14 @@ For a moving platform, add your parent 'node patrol path' object into the moving
 For the Seraphim or its spotlight, you must use a Seraphim checkpoint to set new patrols. See below for information on setting up a Seraphim checkpoint. <br>
 
 ## Respawn Points
-Respawn points allow the player to save progress in the level and reappear midway through on death. Use the respawn point prefab to set up a new respawn. It has two parts, the collider and the point. The point is the position the player respawns at. The collider activates the respawn point when the player touches it. You can move these two independently of each other.
+Respawn points allow the player to save progress in the level and reappear midway through on death. Use the respawn point prefab to set up a new respawn. It has two parts, the collider and the point. The point is the position the player respawns at. The collider activates the respawn point when the player touches it. You can move these two independently of each other. <br>
 KNOWN BUG: The respawn system does not properly account for the absence of certain enemies in a level. If you are making a new scene and running into error messages when the player dies, make sure the scene contains empty objects tagged 'BigAngelSpawner' 'SmallAngelSpawner' and 'SnitchAngelSpawner'. Working on a fix for this.
 
 ## Angel Spawners
+Angel spawners create new angels in the scene, and allow angels to be reset when the player is killed. Angel prefabs should never be directly added to a scene, as these angels will encounter errors pathfinding, and won't reset when the player dies. Instead, add angel spawners. The SmallAngelSpawner and SnitchAngelSpawner prefab work out of the box, but all the values inside can be further modified to alter the statistics of the spawned angels. For angels to properly navigate, you must also bake a navigation mesh for the scene. Details on how to do this can be found online.<br>
+Small Angels chase the player around, and kill them by attacking.
+Snitch Angels alert the scene's Seraphim when they detect the player, sending it into pursuit mode.
+Note: The snitch angel is designed to work with the Seraphim, and may throw error messages if added to a level that does not contain a Seraphim.
 
 ## The Seraphim
+The Seraphim 
